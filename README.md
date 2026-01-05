@@ -1,4 +1,4 @@
-# traffic-accident-injury-severity
+# Predicting Injury Severity of Vehicle Accidents
 Group project using predictive models that estimate the severity of injuries from traffic accidents. The goal is to understand the factors that contribute to injury outcomes and determine if it is possible to predict the severity of accidents as they occur, helping to prioritize resources.
 
 **File Contents**
